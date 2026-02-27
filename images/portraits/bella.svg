@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="bella-bg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#4a2a2a"/>
+      <stop offset="100%" stop-color="#2a1210"/>
+    </radialGradient>
+    <radialGradient id="bella-glow" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#d4c4a1" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#d4c4a1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" fill="url(#bella-bg)"/>
+  <rect width="200" height="200" fill="url(#bella-glow)"/>
+
+  <!-- Border frame -->
+  <rect x="4" y="4" width="192" height="192" fill="none" stroke="#8b3a1a" stroke-width="1.5" opacity="0.6"/>
+  <rect x="8" y="8" width="184" height="184" fill="none" stroke="#c4944a" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Shoulders -->
+  <path d="M50,195 Q58,165 72,155 Q85,148 100,146 Q115,148 128,155 Q142,165 150,195" fill="#4a2518" stroke="#6b3d1a" stroke-width="0.5"/>
+
+  <!-- High collar - Victorian -->
+  <path d="M78,155 L82,140 Q90,135 100,134 Q110,135 118,140 L122,155" fill="#5a3520" stroke="#8b5a30" stroke-width="0.8"/>
+  <!-- Collar details -->
+  <path d="M84,142 Q100,138 116,142" fill="none" stroke="#c4944a" stroke-width="0.5" opacity="0.4"/>
+  <path d="M86,146 Q100,142 114,146" fill="none" stroke="#c4944a" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Collar brooch -->
+  <circle cx="100" cy="139" r="2.5" fill="#8b3a1a" stroke="#c4944a" stroke-width="0.5"/>
+  <circle cx="100" cy="139" r="1" fill="#c4944a" opacity="0.6"/>
+
+  <!-- Neck -->
+  <path d="M90,134 Q90,125 92,120 L108,120 Q110,125 110,134" fill="#5a3a22" stroke="#7a4a28" stroke-width="0.3"/>
+
+  <!-- Head shape - refined, oval -->
+  <ellipse cx="100" cy="95" rx="27" ry="33" fill="#5a3a22" stroke="#7a4a28" stroke-width="0.5"/>
+
+  <!-- Chin - delicate -->
+  <path d="M76,100 Q80,122 92,128 Q100,132 108,128 Q120,122 124,100" fill="#5a3a22"/>
+
+  <!-- Eyes - alert, intelligent -->
+  <ellipse cx="88" cy="92" rx="6" ry="3.5" fill="#3d2215" stroke="#7a4a28" stroke-width="0.5"/>
+  <ellipse cx="112" cy="92" rx="6" ry="3.5" fill="#3d2215" stroke="#7a4a28" stroke-width="0.5"/>
+  <circle cx="89" cy="91.5" r="2" fill="#6b4a28"/>
+  <circle cx="113" cy="91.5" r="2" fill="#6b4a28"/>
+  <circle cx="89.5" cy="91" r="0.8" fill="#d4c4a1" opacity="0.7"/>
+  <circle cx="113.5" cy="91" r="0.8" fill="#d4c4a1" opacity="0.7"/>
+
+  <!-- Eyebrows - arched -->
+  <path d="M81,86 Q87,83 95,85" fill="none" stroke="#7a4a28" stroke-width="1" opacity="0.7"/>
+  <path d="M105,85 Q113,83 119,86" fill="none" stroke="#7a4a28" stroke-width="1" opacity="0.7"/>
+
+  <!-- Spectacles -->
+  <circle cx="88" cy="92" r="9" fill="none" stroke="#c4944a" stroke-width="1.2" opacity="0.7"/>
+  <circle cx="112" cy="92" r="9" fill="none" stroke="#c4944a" stroke-width="1.2" opacity="0.7"/>
+  <!-- Spectacle bridge -->
+  <path d="M97,92 Q100,90 103,92" fill="none" stroke="#c4944a" stroke-width="1" opacity="0.7"/>
+  <!-- Spectacle arms -->
+  <line x1="79" y1="91" x2="73" y2="89" stroke="#c4944a" stroke-width="0.8" opacity="0.5"/>
+  <line x1="121" y1="91" x2="127" y2="89" stroke="#c4944a" stroke-width="0.8" opacity="0.5"/>
+  <!-- Lens glint -->
+  <path d="M82,87 Q84,86 86,87" fill="none" stroke="#d4c4a1" stroke-width="0.5" opacity="0.4"/>
+  <path d="M108,87 Q110,86 112,87" fill="none" stroke="#d4c4a1" stroke-width="0.5" opacity="0.4"/>
+
+  <!-- Nose - small, refined -->
+  <path d="M99,95 L97,105 Q100,108 103,105 L101,95" fill="none" stroke="#7a4a28" stroke-width="0.6" opacity="0.5"/>
+
+  <!-- Mouth - composed -->
+  <path d="M92,114 Q96,116 100,115 Q104,116 108,114" fill="none" stroke="#8b5a30" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Hair - Victorian updo -->
+  <path d="M70,90 Q68,65 78,52 Q88,42 100,40 Q112,42 122,52 Q132,65 130,90" fill="#3d1e0e" stroke="#5a3018" stroke-width="0.5"/>
+
+  <!-- Hair volume on top - updo bun -->
+  <ellipse cx="100" cy="42" rx="18" ry="12" fill="#3d1e0e" stroke="#5a3018" stroke-width="0.5"/>
+  <ellipse cx="100" cy="38" rx="14" ry="10" fill="#4a2815" stroke="#5a3018" stroke-width="0.5"/>
+
+  <!-- Hair wave details -->
+  <path d="M74,75 Q78,70 76,62" fill="none" stroke="#5a3018" stroke-width="0.8" opacity="0.5"/>
+  <path d="M126,75 Q122,70 124,62" fill="none" stroke="#5a3018" stroke-width="0.8" opacity="0.5"/>
+  <path d="M88,45 Q95,40 100,42 Q105,40 112,45" fill="none" stroke="#5a3018" stroke-width="0.6" opacity="0.4"/>
+
+  <!-- Hair pin accents -->
+  <circle cx="108" cy="36" r="1.5" fill="#c4944a" opacity="0.5"/>
+  <line x1="108" y1="36" x2="110" y2="42" stroke="#c4944a" stroke-width="0.5" opacity="0.5"/>
+  <circle cx="92" cy="37" r="1.5" fill="#c4944a" opacity="0.5"/>
+  <line x1="92" y1="37" x2="90" y2="43" stroke="#c4944a" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- Side hair wisps -->
+  <path d="M72,88 Q70,95 72,102" fill="none" stroke="#3d1e0e" stroke-width="1.5"/>
+  <path d="M128,88 Q130,95 128,102" fill="none" stroke="#3d1e0e" stroke-width="1.5"/>
+
+  <!-- Ambient particles -->
+  <circle cx="30" cy="35" r="0.8" fill="#d4c4a1" opacity="0.12"/>
+  <circle cx="165" cy="50" r="1" fill="#c4944a" opacity="0.1"/>
+  <circle cx="40" cy="165" r="0.6" fill="#c4944a" opacity="0.12"/>
+
+  <!-- Name plate -->
+  <rect x="50" y="180" width="100" height="14" rx="2" fill="#2a1210" stroke="#8b3a1a" stroke-width="0.5" opacity="0.8"/>
+  <text x="100" y="191" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#c4944a" letter-spacing="2">BELLA</text>
+</svg>

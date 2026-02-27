@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faces &amp; Foes — Blood on the Bayou</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav-bar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Blood on the Bayou</a>
+      <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">The Story</a></li>
+        <li><a href="characters.html">The Posse</a></li>
+        <li><a href="npcs.html" class="active">Faces &amp; Foes</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="map.html">Map</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <h1>Faces &amp; Foes</h1>
+    <p class="subtitle">The allies, enemies, and unknowns the posse has encountered on their journey</p>
+  </header>
+
+  <main class="main-content">
+
+    <!-- ALLIES -->
+    <section class="content-section">
+      <h2>Allies &amp; Contacts</h2>
+    </section>
+
+    <div class="character-grid">
+
+      <div class="character-card">
+        <h3>Madame Celestine Leveau</h3>
+        <span class="role">Voodoo Practitioner &bull; Memphis</span>
+        <span class="tag ally">Ally</span>
+        <div class="description">
+          <p>A stately woman of Haitian descent who operates a boarding house in Memphis that is considerably more than it appears. Madame Leveau (no relation to the famous Marie, she'll remind you sharply) is a practitioner of <strong>genuine voodoo</strong> — not the parlor tricks and tourist hexes of the New Orleans scene, but the real tradition passed down from her grandmother.</p>
+          <p>She took the posse in after they arrived in Memphis half-starved and hunted. Her motives are unclear: she speaks of "debts owed to the spirits" and warns that the bell's toll has set events in motion that cannot be stopped, only directed. She seems to know far more than she's willing to share.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Location</dt><dd>Memphis, Tennessee</dd>
+            <dt>Disposition</dt><dd>Helpful but guarded</dd>
+            <dt>Knows About</dt><dd>The Consortium, the Drowned Bell, the Hunting Grounds</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="character-card">
+        <h3>Sheriff Hank Tulley</h3>
+        <span class="role">Lawman &bull; Perdition</span>
+        <span class="tag ally">Ally</span>
+        <div class="description">
+          <p>The long-suffering sheriff of Perdition — a stout, balding man with a walrus mustache and a permanent expression of exhausted resignation. Tulley isn't brave, clever, or particularly competent, but he's <strong>stubborn</strong> and he <strong>stayed</strong> when half the town fled after the dead started walking. That counts for something.</p>
+          <p>He aided the posse during the defense of the church and has been doing his best to hold Perdition together in the aftermath. He writes the posse occasional letters — badly spelled but earnest — updating them on conditions in town.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Location</dt><dd>Perdition, Louisiana</dd>
+            <dt>Disposition</dt><dd>Grateful, overwhelmed</dd>
+            <dt>Knows About</dt><dd>Local history, town politics, the dead rising</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="character-card">
+        <h3>Elijah Thorn</h3>
+        <span class="role">Pinkerton Agent &bull; Traveling</span>
+        <span class="tag neutral">Uncertain</span>
+        <div class="description">
+          <p>A gaunt, impeccably dressed man who appeared in Perdition shortly after the bell incident, claiming to be investigating "irregularities in ghost rock distribution" on behalf of the Agency. Thorn is polite, methodical, and deeply unsettling — he asks questions like a man who already knows the answers and is testing whether you'll lie.</p>
+          <p>He's provided the posse with useful intelligence about the Consortium's operations, but his motives are suspect. The Agency has its own agenda regarding the supernatural, and Thorn's interest in the Drowned Bell may not align with the posse's goals.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Location</dt><dd>Unknown — appears and disappears</dd>
+            <dt>Disposition</dt><dd>Cordial but unreadable</dd>
+            <dt>Knows About</dt><dd>Ghost rock trade, Agency operations, the Consortium's leadership</dd>
+          </dl>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ENEMIES -->
+    <section class="content-section" style="margin-top: 2rem;">
+      <h2>Enemies</h2>
+    </section>
+
+    <div class="character-grid">
+
+      <div class="character-card">
+        <h3>Dr. Lysander Crowe</h3>
+        <span class="role">Mad Scientist &bull; Consortium Leader</span>
+        <span class="tag danger">Enemy</span>
+        <div class="description">
+          <p>The architect of the Drowned Bell ritual and the de facto leader of the Consortium. Crowe is a former Union Army surgeon who became obsessed with ghost rock's resonance properties after witnessing its effects on the battlefield. He's calm, articulate, and utterly convinced that what he's doing is <strong>necessary</strong> — which makes him far more dangerous than a simple madman.</p>
+          <p>He escaped the tunnels before the posse could reach him. Intelligence suggests he's regrouping somewhere upriver, likely with significant resources. He regards the posse as an inconvenience, not a threat — a miscalculation he may come to regret.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Last Known Location</dt><dd>Unknown — fled north</dd>
+            <dt>Threat Level</dt><dd>Extreme</dd>
+            <dt>Known Associates</dt><dd>The Scarecrow, remaining Consortium cells</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="character-card">
+        <h3>The Scarecrow</h3>
+        <span class="role">Harrowed Enforcer &bull; Consortium</span>
+        <span class="tag danger">Enemy</span>
+        <div class="description">
+          <p>A towering, skeletal figure in a tattered duster and a burlap mask, the Scarecrow serves as Crowe's enforcer and field commander. It was once a man named <strong>Jeremiah Slade</strong>, a Confederate guerrilla who died at the Battle of Shiloh and came back <em>wrong</em>. The manitou riding Slade's corpse is vicious and cunning, and it has turned the body into a weapon — unnaturally fast, unnaturally strong, and very, very hard to kill.</p>
+          <p>The posse has fought the Scarecrow twice. Both times, they thought they'd put it down. Both times, they were wrong.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Last Known Location</dt><dd>Perdition outskirts (last sighting)</dd>
+            <dt>Threat Level</dt><dd>Severe — Harrowed</dd>
+            <dt>Known Abilities</dt><dd>Supernatural resilience, fear aura, unnatural strength</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="character-card">
+        <h3>Vittoria "Widow" Marchetti</h3>
+        <span class="role">Assassin &bull; Bayou Vermilion</span>
+        <span class="tag danger">Enemy</span>
+        <div class="description">
+          <p>A Sicilian-born killer employed by <strong>Bayou Vermilion Railroad</strong>, the Widow was sent to Perdition to protect the company's ghost rock interests and silence anyone who learned too much about the Consortium's connection to the railroad. She's elegant, patient, and entirely without mercy — a woman who poisons a glass of wine with the same care she'd use to arrange flowers.</p>
+          <p>She's the one who burned Lucky's saloon in New Orleans. Lucky has made it clear that their business with the Widow is personal, and no amount of pragmatism will keep her from settling the score.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Last Known Location</dt><dd>New Orleans (suspected)</dd>
+            <dt>Threat Level</dt><dd>High</dd>
+            <dt>Known Methods</dt><dd>Poison, manipulation, Bayou Vermilion resources</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="character-card">
+        <h3>The Lantern Man</h3>
+        <span class="role">Unknown Entity &bull; The Bayou</span>
+        <span class="tag danger">Enemy</span>
+        <div class="description">
+          <p>No one knows what the Lantern Man is. It appears as a vaguely humanoid shape drifting through the cypress groves of the bayou, trailing a pale green luminescence that seems to come from within its body. Those who follow it lose their memories. Those who get too close don't come back at all.</p>
+          <p>Coyote believes it's a <strong>guardian</strong> — not protecting people from the thing beneath the water, but protecting the thing beneath the water from people. Since the bell tolled, sightings have increased. It's been seen as far north as Natchez.</p>
+          <p>The posse has not confronted it directly. Coyote has strongly advised against doing so.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Location</dt><dd>The bayou — expanding range</dd>
+            <dt>Threat Level</dt><dd>Unknown (presumed extreme)</dd>
+            <dt>Known Abilities</dt><dd>Memory erasure, luring, incorporeal movement</dd>
+          </dl>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- DECEASED / MISSING -->
+    <section class="content-section" style="margin-top: 2rem;">
+      <h2>The Dead &amp; The Missing</h2>
+    </section>
+
+    <div class="character-grid">
+
+      <div class="character-card">
+        <h3>Aldous Merriweather</h3>
+        <span class="role">Scholar &bull; Deceased</span>
+        <span class="tag neutral">Deceased</span>
+        <div class="description">
+          <p>The man who started it all. Merriweather was found dead at his writing desk, but the letters he sent arrived <em>after</em> his death. His study contained years of research into the Consortium, the Drowned Bell, and the thing beneath the bayou. How he knew what he knew — and how he sent letters from beyond the grave — remains one of the posse's central mysteries.</p>
+          <p>Dr. Kingsley has preserved his notes and is slowly deciphering them. What she's found so far has been equal parts illuminating and terrifying.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Status</dt><dd>Dead (confirmed) — circumstances suspicious</dd>
+            <dt>Legacy</dt><dd>Research notes, the letters, unanswered questions</dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="character-card">
+        <h3>Miriam Blackwood</h3>
+        <span class="role">Reverend Blackwood's Sister &bull; Missing</span>
+        <span class="tag neutral">Missing</span>
+        <div class="description">
+          <p>Josiah's younger sister vanished from a freedmen's settlement near Vicksburg in 1872. Merriweather's letter claimed she was alive, and evidence found in the Consortium's tunnels suggests she was taken — not randomly, but deliberately. Her name appeared on a manifest alongside the words <strong>"suitable vessel."</strong></p>
+          <p>What that means, and where Miriam is now, the posse has yet to discover. It is the question that drives Josiah forward when faith and courage fail.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Status</dt><dd>Missing since 1872</dd>
+            <dt>Last Known Location</dt><dd>Freedmen's settlement near Vicksburg, Mississippi</dd>
+          </dl>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Blood on the Bayou &bull; A Deadlands: The Weird West Campaign &bull; 1876–1877</p>
+    <p>Deadlands is &copy; Pinnacle Entertainment Group. This is a fan-made campaign chronicle.</p>
+  </footer>
+
+</body>
+</html>

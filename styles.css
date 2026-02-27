@@ -1,0 +1,1059 @@
+/* ============================================
+   Deadlands Campaign Site - Weathered Western
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Rye&family=IM+Fell+English:ital@0;1&family=Special+Elite&display=swap');
+
+/* --- Reset & Base --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --parchment: #f4e4c1;
+  --parchment-dark: #d4c4a1;
+  --ink: #2c1810;
+  --ink-faded: #5a3d2b;
+  --rust: #8b3a1a;
+  --rust-light: #b85a3a;
+  --blood: #6b1010;
+  --gold: #c4944a;
+  --shadow: rgba(44, 24, 16, 0.3);
+  --charcoal: #1a1008;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'IM Fell English', Georgia, serif;
+  background-color: var(--charcoal);
+  color: var(--ink);
+  line-height: 1.7;
+  font-size: 18px;
+}
+
+/* --- Parchment Background Texture (CSS only) --- */
+.parchment {
+  background:
+    linear-gradient(135deg, transparent 0%, rgba(44, 24, 16, 0.03) 50%, transparent 100%),
+    linear-gradient(to bottom, #f4e4c1 0%, #ede0b8 20%, #f0ddb0 40%, #e8d5a8 60%, #f2e0b8 80%, #ecdaae 100%);
+  position: relative;
+}
+
+.parchment::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(139, 58, 26, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(139, 58, 26, 0.04) 0%, transparent 40%),
+    radial-gradient(ellipse at 50% 80%, rgba(107, 16, 16, 0.03) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+/* --- Navigation --- */
+.nav-bar {
+  background: linear-gradient(to bottom, #1a1008, #2c1810);
+  border-bottom: 3px solid var(--rust);
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+.nav-brand {
+  font-family: 'Rye', cursive;
+  color: var(--gold);
+  font-size: 1.4rem;
+  text-decoration: none;
+  padding: 1rem 0;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  white-space: nowrap;
+}
+
+.nav-brand:hover {
+  color: #dab06a;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 0;
+}
+
+.nav-links a {
+  font-family: 'Special Elite', cursive;
+  color: var(--parchment-dark);
+  text-decoration: none;
+  padding: 1.2rem 1.5rem;
+  display: block;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  transition: color 0.2s, background 0.2s;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -3px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--gold);
+  background: rgba(196, 148, 74, 0.08);
+  border-bottom-color: var(--gold);
+}
+
+/* Mobile nav toggle */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--gold);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+/* --- Page Header / Hero --- */
+.page-hero {
+  background: linear-gradient(to bottom, #2c1810, #3d2215, #2c1810);
+  text-align: center;
+  padding: 3rem 2rem;
+  border-bottom: 2px solid var(--rust);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background:
+    radial-gradient(ellipse at center, rgba(196, 148, 74, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.page-hero h1 {
+  font-family: 'Rye', cursive;
+  color: var(--gold);
+  font-size: 2.8rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+  margin-bottom: 0.5rem;
+  position: relative;
+}
+
+.page-hero .subtitle {
+  font-family: 'IM Fell English', serif;
+  font-style: italic;
+  color: var(--parchment-dark);
+  font-size: 1.1rem;
+  opacity: 0.8;
+  position: relative;
+}
+
+/* Decorative divider */
+.divider {
+  text-align: center;
+  margin: 2rem 0;
+  color: var(--rust);
+  font-size: 1.2rem;
+  opacity: 0.6;
+}
+
+.divider::before,
+.divider::after {
+  content: '———';
+  margin: 0 0.5rem;
+}
+
+/* --- Main Content --- */
+.main-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.content-section {
+  background:
+    linear-gradient(135deg, transparent 0%, rgba(44, 24, 16, 0.03) 50%, transparent 100%),
+    linear-gradient(to bottom, #f4e4c1, #ede0b8, #f0ddb0);
+  border: 1px solid var(--parchment-dark);
+  border-radius: 2px;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.3),
+    inset 0 0 40px rgba(139, 58, 26, 0.04);
+  position: relative;
+}
+
+.content-section::after {
+  content: '';
+  position: absolute;
+  top: 8px; left: 8px; right: 8px; bottom: 8px;
+  border: 1px solid rgba(139, 58, 26, 0.1);
+  border-radius: 1px;
+  pointer-events: none;
+}
+
+/* --- Typography --- */
+h2 {
+  font-family: 'Rye', cursive;
+  color: var(--rust);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid rgba(139, 58, 26, 0.2);
+}
+
+h3 {
+  font-family: 'Rye', cursive;
+  color: var(--ink-faded);
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+strong {
+  color: var(--rust);
+}
+
+em {
+  color: var(--ink-faded);
+}
+
+/* --- Character Cards --- */
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.character-card {
+  background:
+    linear-gradient(to bottom, #f4e4c1, #ecdaae);
+  border: 2px solid var(--parchment-dark);
+  border-radius: 2px;
+  padding: 2rem;
+  box-shadow:
+    0 3px 10px rgba(0, 0, 0, 0.3),
+    inset 0 0 30px rgba(139, 58, 26, 0.04);
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.character-card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.4),
+    inset 0 0 30px rgba(139, 58, 26, 0.04);
+}
+
+.character-card::before {
+  content: '';
+  position: absolute;
+  top: 6px; left: 6px; right: 6px; bottom: 6px;
+  border: 1px solid rgba(139, 58, 26, 0.12);
+  pointer-events: none;
+}
+
+.character-card h3 {
+  font-family: 'Rye', cursive;
+  color: var(--rust);
+  font-size: 1.3rem;
+  margin-bottom: 0.25rem;
+}
+
+.character-card .role {
+  font-family: 'Special Elite', cursive;
+  color: var(--gold);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.character-card .description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.character-card .stats {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed rgba(139, 58, 26, 0.2);
+  font-family: 'Special Elite', cursive;
+  font-size: 0.85rem;
+  color: var(--ink-faded);
+}
+
+.character-card .stats dt {
+  display: inline;
+  font-weight: bold;
+  color: var(--rust);
+}
+
+.character-card .stats dt::after {
+  content: ': ';
+}
+
+.character-card .stats dd {
+  display: inline;
+  margin: 0;
+}
+
+.character-card .stats dd::after {
+  content: '\A';
+  white-space: pre;
+}
+
+.tag {
+  display: inline-block;
+  font-family: 'Special Elite', cursive;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border: 1px solid var(--rust);
+  color: var(--rust);
+  border-radius: 2px;
+  margin-right: 0.3rem;
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tag.danger {
+  border-color: var(--blood);
+  color: var(--blood);
+  background: rgba(107, 16, 16, 0.05);
+}
+
+.tag.ally {
+  border-color: #2a6b2a;
+  color: #2a6b2a;
+  background: rgba(42, 107, 42, 0.05);
+}
+
+.tag.neutral {
+  border-color: var(--ink-faded);
+  color: var(--ink-faded);
+}
+
+/* --- Journal Entries --- */
+.journal-entry {
+  background:
+    linear-gradient(to bottom, #f4e4c1, #ede0b8);
+  border: 1px solid var(--parchment-dark);
+  border-left: 4px solid var(--rust);
+  padding: 2rem 2rem 2rem 2.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.journal-entry .date {
+  font-family: 'Special Elite', cursive;
+  color: var(--rust);
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.journal-entry h3 {
+  font-family: 'Rye', cursive;
+  color: var(--ink);
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.journal-entry .journal-text {
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.journal-entry .journal-text p:first-child::first-letter {
+  font-family: 'Rye', cursive;
+  font-size: 2.5em;
+  float: left;
+  line-height: 0.8;
+  margin-right: 0.1em;
+  margin-top: 0.05em;
+  color: var(--rust);
+}
+
+.journal-entry .author {
+  text-align: right;
+  font-family: 'Special Elite', cursive;
+  color: var(--ink-faded);
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.journal-entry .author::before {
+  content: '— ';
+}
+
+/* --- Story Timeline --- */
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--rust), var(--parchment-dark), var(--rust));
+}
+
+.timeline-event {
+  position: relative;
+  margin-bottom: 2rem;
+  padding-left: 1.5rem;
+}
+
+.timeline-event::before {
+  content: '';
+  position: absolute;
+  left: -2.35rem;
+  top: 0.5rem;
+  width: 12px;
+  height: 12px;
+  background: var(--rust);
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+}
+
+/* --- Wanted Poster style (for villain NPCs) --- */
+.wanted-poster {
+  background: linear-gradient(to bottom, #f4e4c1, #e8d5a0);
+  border: 3px double var(--ink-faded);
+  padding: 2rem;
+  text-align: center;
+  max-width: 400px;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.wanted-poster h3 {
+  font-family: 'Rye', cursive;
+  font-size: 2rem;
+  color: var(--blood);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.wanted-poster .bounty {
+  font-family: 'Special Elite', cursive;
+  font-size: 1.5rem;
+  color: var(--rust);
+}
+
+/* --- Footer --- */
+.site-footer {
+  background: linear-gradient(to bottom, #2c1810, #1a1008);
+  border-top: 3px solid var(--rust);
+  text-align: center;
+  padding: 2rem;
+  color: var(--parchment-dark);
+  font-size: 0.85rem;
+  font-family: 'Special Elite', cursive;
+  opacity: 0.8;
+}
+
+/* --- Quick Nav Links (index page) --- */
+.quick-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.quick-nav a {
+  display: block;
+  background: linear-gradient(to bottom, #f4e4c1, #ecdaae);
+  border: 2px solid var(--parchment-dark);
+  padding: 1.5rem;
+  text-decoration: none;
+  color: var(--ink);
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.quick-nav a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  border-color: var(--rust);
+}
+
+.quick-nav a h3 {
+  font-family: 'Rye', cursive;
+  color: var(--rust);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.quick-nav a p {
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--ink-faded);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #1a1008;
+    border-bottom: 3px solid var(--rust);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 1rem 2rem;
+    border-bottom: 1px solid rgba(196, 148, 74, 0.1);
+    margin-bottom: 0;
+  }
+
+  .nav-inner {
+    flex-wrap: wrap;
+  }
+
+  .page-hero h1 {
+    font-size: 2rem;
+  }
+
+  .content-section {
+    padding: 1.5rem;
+  }
+
+  .character-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main-content {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 16px;
+  }
+
+  .page-hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .page-hero {
+    padding: 2rem 1rem;
+  }
+}
+
+/* ============================================
+   Character Portraits
+   ============================================ */
+.portrait-frame {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.portrait {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+  box-shadow:
+    0 0 0 4px var(--parchment-dark),
+    0 0 0 6px var(--rust),
+    0 4px 12px rgba(0, 0, 0, 0.4);
+  filter: sepia(30%) contrast(1.1);
+  object-fit: cover;
+  display: inline-block;
+}
+
+/* ============================================
+   Player Notes
+   ============================================ */
+.player-notes {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed rgba(139, 58, 26, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+.notes-toggle {
+  font-family: 'Special Elite', cursive;
+  background: none;
+  border: 1px solid var(--parchment-dark);
+  color: var(--ink-faded);
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  transition: color 0.2s, border-color 0.2s;
+  width: 100%;
+  text-align: left;
+}
+
+.notes-toggle:hover {
+  color: var(--rust);
+  border-color: var(--rust);
+}
+
+.notes-toggle::after {
+  content: ' \25BC';
+  float: right;
+  font-size: 0.7rem;
+}
+
+.player-notes.open .notes-toggle::after {
+  content: ' \25B2';
+}
+
+.notes-body {
+  display: none;
+  margin-top: 0.5rem;
+  position: relative;
+}
+
+.player-notes.open .notes-body {
+  display: block;
+}
+
+.player-notes textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 0.75rem;
+  font-family: 'Special Elite', cursive;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.3);
+  border: 1px solid var(--parchment-dark);
+  border-radius: 2px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.player-notes textarea:focus {
+  outline: none;
+  border-color: var(--rust);
+  box-shadow: 0 0 0 2px rgba(139, 58, 26, 0.15);
+}
+
+.notes-saved {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  font-family: 'Special Elite', cursive;
+  font-size: 0.75rem;
+  color: #2a6b2a;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.notes-saved.visible {
+  opacity: 1;
+}
+
+/* ============================================
+   View Full Sheet Button
+   ============================================ */
+.btn-view-sheet {
+  display: block;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.6rem 1rem;
+  font-family: 'Special Elite', cursive;
+  font-size: 0.9rem;
+  color: var(--parchment);
+  background: linear-gradient(to bottom, var(--rust), var(--blood));
+  border: 1px solid var(--blood);
+  border-radius: 2px;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: background 0.2s, transform 0.1s;
+  position: relative;
+  z-index: 1;
+}
+
+.btn-view-sheet:hover {
+  background: linear-gradient(to bottom, var(--rust-light), var(--rust));
+  transform: translateY(-1px);
+}
+
+/* ============================================
+   Character Sheet Modal
+   ============================================ */
+.sheet-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.sheet-overlay.open {
+  display: flex;
+}
+
+.sheet-modal {
+  background: linear-gradient(to bottom, #f4e4c1, #ecdaae);
+  border: 2px solid var(--rust);
+  border-radius: 4px;
+  max-width: 700px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  position: relative;
+}
+
+.sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--rust);
+}
+
+.sheet-header h2 {
+  font-family: 'Rye', cursive;
+  color: var(--rust);
+  font-size: 1.5rem;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.sheet-close {
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: var(--ink-faded);
+  cursor: pointer;
+  line-height: 1;
+  padding: 0 0.25rem;
+}
+
+.sheet-close:hover {
+  color: var(--blood);
+}
+
+.sheet-section {
+  margin-bottom: 1.5rem;
+}
+
+.sheet-section h3 {
+  font-family: 'Rye', cursive;
+  color: var(--rust);
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid rgba(139, 58, 26, 0.2);
+}
+
+.sheet-traits,
+.sheet-derived,
+.sheet-condition {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.sheet-traits label,
+.sheet-derived label,
+.sheet-condition label {
+  font-family: 'Special Elite', cursive;
+  font-size: 0.85rem;
+  color: var(--ink-faded);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.die-select,
+.derived-input,
+.cond-input {
+  font-family: 'Special Elite', cursive;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.4rem;
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid var(--parchment-dark);
+  border-radius: 2px;
+  color: var(--ink);
+}
+
+.derived-input,
+.cond-input {
+  width: 60px;
+}
+
+.die-select:focus,
+.derived-input:focus,
+.cond-input:focus {
+  outline: none;
+  border-color: var(--rust);
+}
+
+/* Skills */
+.sheet-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.skill-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skill-name {
+  font-family: 'Special Elite', cursive;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.4rem;
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid var(--parchment-dark);
+  border-radius: 2px;
+  color: var(--ink);
+  flex: 1;
+}
+
+.skill-name:focus {
+  outline: none;
+  border-color: var(--rust);
+}
+
+.skill-remove {
+  background: none;
+  border: none;
+  color: var(--blood);
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 0 0.3rem;
+  line-height: 1;
+}
+
+.btn-add-skill {
+  font-family: 'Special Elite', cursive;
+  font-size: 0.8rem;
+  color: var(--rust);
+  background: none;
+  border: 1px dashed var(--parchment-dark);
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.btn-add-skill:hover {
+  border-color: var(--rust);
+}
+
+/* Sheet text areas */
+.sheet-textarea {
+  width: 100%;
+  min-height: 60px;
+  padding: 0.5rem;
+  font-family: 'Special Elite', cursive;
+  font-size: 0.85rem;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.3);
+  border: 1px solid var(--parchment-dark);
+  border-radius: 2px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.sheet-textarea:focus {
+  outline: none;
+  border-color: var(--rust);
+}
+
+/* ============================================
+   Map Page
+   ============================================ */
+#map-container {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 60px - 80px);
+  min-height: 500px;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+  filter: sepia(40%) brightness(0.95);
+}
+
+/* Custom marker style */
+.map-marker {
+  background: none !important;
+  border: none !important;
+}
+
+/* Map popup styling */
+.map-popup h3 {
+  font-family: 'Rye', cursive;
+  color: var(--rust);
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.map-popup .popup-date {
+  font-family: 'Special Elite', cursive;
+  color: var(--gold);
+  font-size: 0.8rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.map-popup p {
+  font-family: 'IM Fell English', serif;
+  font-size: 0.85rem;
+  color: var(--ink);
+  line-height: 1.5;
+  text-align: left;
+  margin-bottom: 0.5rem;
+}
+
+.map-popup .popup-link a {
+  font-family: 'Special Elite', cursive;
+  color: var(--rust);
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+.map-popup .popup-link a:hover {
+  color: var(--blood);
+  text-decoration: underline;
+}
+
+.leaflet-popup-content-wrapper {
+  background: linear-gradient(to bottom, #f4e4c1, #ecdaae) !important;
+  border: 1px solid var(--parchment-dark) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4) !important;
+}
+
+.leaflet-popup-tip {
+  background: #ecdaae !important;
+}
+
+/* Map legend */
+.map-legend {
+  position: absolute;
+  bottom: 2rem;
+  right: 1rem;
+  background: linear-gradient(to bottom, #f4e4c1, #ecdaae);
+  border: 1px solid var(--parchment-dark);
+  border-radius: 2px;
+  padding: 1rem;
+  z-index: 800;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-family: 'Special Elite', cursive;
+  font-size: 0.8rem;
+  color: var(--ink-faded);
+}
+
+.map-legend h4 {
+  font-family: 'Rye', cursive;
+  color: var(--rust);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid var(--charcoal);
+  flex-shrink: 0;
+}
+
+.legend-line {
+  width: 20px;
+  height: 0;
+  border-top: 2px dashed var(--gold);
+  flex-shrink: 0;
+}
+
+/* Map responsive */
+@media (max-width: 768px) {
+  #map-container {
+    height: calc(100vh - 60px - 60px);
+  }
+
+  .map-legend {
+    bottom: 1rem;
+    right: 0.5rem;
+    padding: 0.75rem;
+    font-size: 0.75rem;
+  }
+
+  .sheet-modal {
+    max-height: 100vh;
+    height: 100%;
+    border-radius: 0;
+    padding: 1rem;
+  }
+
+  .sheet-overlay {
+    padding: 0;
+  }
+}

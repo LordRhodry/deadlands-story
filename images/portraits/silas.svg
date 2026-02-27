@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="silas-bg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#5a3018"/>
+      <stop offset="100%" stop-color="#2a1508"/>
+    </radialGradient>
+    <radialGradient id="silas-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c4944a" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#c4944a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" fill="url(#silas-bg)"/>
+  <rect width="200" height="200" fill="url(#silas-glow)"/>
+
+  <!-- Border frame -->
+  <rect x="4" y="4" width="192" height="192" fill="none" stroke="#8b3a1a" stroke-width="1.5" opacity="0.6"/>
+  <rect x="8" y="8" width="184" height="184" fill="none" stroke="#c4944a" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Neck / Shoulders -->
+  <path d="M60,185 Q65,160 80,150 L85,145 Q100,138 115,145 L120,150 Q135,160 140,185" fill="#4a2a12" stroke="#6b3d1a" stroke-width="0.8"/>
+
+  <!-- Coat collar -->
+  <path d="M75,155 L85,145 Q100,140 115,145 L125,155 L120,165 Q100,158 80,165 Z" fill="#3d2010" stroke="#6b3d1a" stroke-width="0.5"/>
+
+  <!-- Head shape -->
+  <ellipse cx="100" cy="110" rx="30" ry="38" fill="#5a3820" stroke="#7a4a28" stroke-width="0.5"/>
+
+  <!-- Jaw - weathered, angular -->
+  <path d="M72,115 Q75,140 88,150 Q100,155 112,150 Q125,140 128,115" fill="#5a3820" stroke="#7a4a28" stroke-width="0.5"/>
+
+  <!-- Weathered face lines -->
+  <line x1="78" y1="118" x2="82" y2="130" stroke="#4a2a12" stroke-width="0.8" opacity="0.6"/>
+  <line x1="122" y1="118" x2="118" y2="130" stroke="#4a2a12" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Squinting eyes - narrow slits -->
+  <path d="M83,105 Q88,102 94,105" fill="none" stroke="#c4944a" stroke-width="1.2" opacity="0.8"/>
+  <path d="M106,105 Q112,102 117,105" fill="none" stroke="#c4944a" stroke-width="1.2" opacity="0.8"/>
+
+  <!-- Eye glint -->
+  <circle cx="88" cy="104" r="1" fill="#d4c4a1" opacity="0.7"/>
+  <circle cx="112" cy="104" r="1" fill="#d4c4a1" opacity="0.7"/>
+
+  <!-- Crow's feet wrinkles -->
+  <path d="M78,103 L82,105" stroke="#7a4a28" stroke-width="0.5" opacity="0.5"/>
+  <path d="M78,105 L82,106" stroke="#7a4a28" stroke-width="0.5" opacity="0.5"/>
+  <path d="M122,103 L118,105" stroke="#7a4a28" stroke-width="0.5" opacity="0.5"/>
+  <path d="M122,105 L118,106" stroke="#7a4a28" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- Nose -->
+  <path d="M98,107 L96,118 Q100,122 104,118 L102,107" fill="none" stroke="#7a4a28" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Grim mouth -->
+  <path d="M90,128 Q95,131 100,130 Q105,131 110,128" fill="none" stroke="#7a4a28" stroke-width="1" opacity="0.6"/>
+
+  <!-- Stubble suggestion -->
+  <circle cx="88" cy="132" r="0.5" fill="#7a4a28" opacity="0.3"/>
+  <circle cx="92" cy="135" r="0.5" fill="#7a4a28" opacity="0.3"/>
+  <circle cx="96" cy="133" r="0.5" fill="#7a4a28" opacity="0.3"/>
+  <circle cx="104" cy="133" r="0.5" fill="#7a4a28" opacity="0.3"/>
+  <circle cx="108" cy="135" r="0.5" fill="#7a4a28" opacity="0.3"/>
+  <circle cx="112" cy="132" r="0.5" fill="#7a4a28" opacity="0.3"/>
+
+  <!-- Ears -->
+  <ellipse cx="70" cy="108" rx="4" ry="7" fill="#5a3820" stroke="#7a4a28" stroke-width="0.5"/>
+  <ellipse cx="130" cy="108" rx="4" ry="7" fill="#5a3820" stroke="#7a4a28" stroke-width="0.5"/>
+
+  <!-- Cowboy hat - brim -->
+  <ellipse cx="100" cy="78" rx="52" ry="10" fill="#3d2010" stroke="#6b3d1a" stroke-width="1"/>
+
+  <!-- Hat crown -->
+  <path d="M72,78 Q74,48 85,42 Q100,36 115,42 Q126,48 128,78" fill="#4a2815" stroke="#6b3d1a" stroke-width="1"/>
+
+  <!-- Hat band -->
+  <rect x="73" y="72" width="54" height="5" rx="1" fill="#8b3a1a" opacity="0.8"/>
+
+  <!-- Hat crease -->
+  <path d="M80,55 Q100,48 120,55" fill="none" stroke="#3d2010" stroke-width="1.5"/>
+
+  <!-- Hat highlight -->
+  <path d="M82,60 Q100,54 118,60" fill="none" stroke="#6b3d1a" stroke-width="0.5" opacity="0.4"/>
+
+  <!-- Dust particles -->
+  <circle cx="35" cy="45" r="1" fill="#c4944a" opacity="0.15"/>
+  <circle cx="160" cy="60" r="0.8" fill="#c4944a" opacity="0.12"/>
+  <circle cx="45" cy="170" r="1.2" fill="#c4944a" opacity="0.1"/>
+  <circle cx="155" cy="155" r="0.6" fill="#c4944a" opacity="0.15"/>
+
+  <!-- Name plate -->
+  <rect x="50" y="180" width="100" height="14" rx="2" fill="#2a1508" stroke="#8b3a1a" stroke-width="0.5" opacity="0.8"/>
+  <text x="100" y="191" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#c4944a" letter-spacing="2">SILAS</text>
+</svg>

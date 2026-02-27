@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="magpie-bg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#3d2a20"/>
+      <stop offset="100%" stop-color="#1e1008"/>
+    </radialGradient>
+    <radialGradient id="magpie-glow" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#c4944a" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#c4944a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" fill="url(#magpie-bg)"/>
+  <rect width="200" height="200" fill="url(#magpie-glow)"/>
+
+  <!-- Border frame -->
+  <rect x="4" y="4" width="192" height="192" fill="none" stroke="#8b3a1a" stroke-width="1.5" opacity="0.6"/>
+  <rect x="8" y="8" width="184" height="184" fill="none" stroke="#c4944a" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Shoulders -->
+  <path d="M48,200 Q55,170 68,158 Q82,148 100,144 Q118,148 132,158 Q145,170 152,200" fill="#3d2215" stroke="#5a3018" stroke-width="0.5"/>
+
+  <!-- High-necked garment (Chinese-influenced) -->
+  <path d="M78,158 Q82,148 92,143 L100,140 L108,143 Q118,148 122,158 L120,168 Q100,160 80,168 Z" fill="#4a2518" stroke="#6b3d1a" stroke-width="0.5"/>
+
+  <!-- Mandarin collar -->
+  <path d="M90,143 Q92,136 96,134 L100,133 L104,134 Q108,136 110,143" fill="#5a3520" stroke="#8b5a30" stroke-width="0.6"/>
+  <!-- Collar frog closure detail -->
+  <path d="M98,136 Q96,138 98,140 Q100,138 102,140 Q104,138 102,136" fill="none" stroke="#c4944a" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- Neck -->
+  <path d="M92,133 Q92,126 94,120 L106,120 Q108,126 108,133" fill="#5a3822" stroke="#6b4228" stroke-width="0.3"/>
+
+  <!-- Head shape - angular, sharp features -->
+  <path d="M74,92 Q72,68 82,56 Q92,46 100,44 Q108,46 118,56 Q128,68 126,92 Q125,110 116,122 Q108,130 100,132 Q92,130 84,122 Q75,110 74,92 Z" fill="#5a3822" stroke="#6b4228" stroke-width="0.5"/>
+
+  <!-- Sharp cheekbones -->
+  <path d="M74,92 Q80,95 86,93" fill="none" stroke="#6b4228" stroke-width="0.6" opacity="0.5"/>
+  <path d="M126,92 Q120,95 114,93" fill="none" stroke="#6b4228" stroke-width="0.6" opacity="0.5"/>
+
+  <!-- Eyes - sharp, alert, almond-shaped -->
+  <path d="M80,86 Q85,82 92,84 Q95,86 92,89 Q87,91 82,88 Z" fill="#2a1508" stroke="#6b4228" stroke-width="0.5"/>
+  <path d="M120,86 Q115,82 108,84 Q105,86 108,89 Q113,91 118,88 Z" fill="#2a1508" stroke="#6b4228" stroke-width="0.5"/>
+  <!-- Iris -->
+  <circle cx="87" cy="86" r="2" fill="#4a2a15"/>
+  <circle cx="113" cy="86" r="2" fill="#4a2a15"/>
+  <!-- Eye glint -->
+  <circle cx="87.5" cy="85.5" r="0.8" fill="#d4c4a1" opacity="0.7"/>
+  <circle cx="113.5" cy="85.5" r="0.8" fill="#d4c4a1" opacity="0.7"/>
+
+  <!-- Eyebrows - clean, angled -->
+  <path d="M80,81 Q86,78 93,80" fill="none" stroke="#3d1e0e" stroke-width="0.8" opacity="0.7"/>
+  <path d="M107,80 Q114,78 120,81" fill="none" stroke="#3d1e0e" stroke-width="0.8" opacity="0.7"/>
+
+  <!-- Nose - delicate, defined -->
+  <path d="M99,88 L97,100 Q99,103 100,103 Q101,103 103,100 L101,88" fill="none" stroke="#6b4228" stroke-width="0.6" opacity="0.5"/>
+
+  <!-- Mouth - slight, determined -->
+  <path d="M92,112 Q96,114 100,113 Q104,114 108,112" fill="none" stroke="#7a4a28" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Hair - dark, pulled back with center part -->
+  <path d="M74,88 Q72,62 82,50 Q92,42 100,40 Q108,42 118,50 Q128,62 126,88" fill="#1a0e06" stroke="#2a1508" stroke-width="0.5"/>
+
+  <!-- Center part -->
+  <line x1="100" y1="40" x2="100" y2="58" stroke="#3d2215" stroke-width="0.8" opacity="0.4"/>
+
+  <!-- Hair pulled back smoothly -->
+  <path d="M75,80 Q72,60 82,50" fill="none" stroke="#2a1508" stroke-width="1" opacity="0.5"/>
+  <path d="M125,80 Q128,60 118,50" fill="none" stroke="#2a1508" stroke-width="1" opacity="0.5"/>
+
+  <!-- Hair flowing back and down -->
+  <path d="M72,88 Q68,100 66,120 Q65,140 68,155" fill="none" stroke="#1a0e06" stroke-width="4"/>
+  <path d="M128,88 Q132,100 134,120 Q135,140 132,155" fill="none" stroke="#1a0e06" stroke-width="4"/>
+
+  <!-- Hair ornament - decorative pin -->
+  <line x1="118" y1="52" x2="130" y2="42" stroke="#c4944a" stroke-width="1"/>
+  <!-- Ornament flower/jewel -->
+  <circle cx="132" cy="40" r="4" fill="#8b3a1a" stroke="#c4944a" stroke-width="0.8"/>
+  <circle cx="132" cy="40" r="2" fill="#c4944a" opacity="0.6"/>
+  <!-- Dangling element -->
+  <line x1="132" y1="44" x2="131" y2="52" stroke="#c4944a" stroke-width="0.5" opacity="0.7"/>
+  <circle cx="131" cy="53" r="1.2" fill="#c4944a" opacity="0.5"/>
+  <line x1="132" y1="44" x2="134" y2="50" stroke="#c4944a" stroke-width="0.5" opacity="0.6"/>
+  <circle cx="134" cy="51" r="1" fill="#c4944a" opacity="0.4"/>
+
+  <!-- Second ornament accent -->
+  <circle cx="130" cy="38" r="1" fill="#d4c4a1" opacity="0.3"/>
+
+  <!-- Ears (partially hidden) -->
+  <path d="M73,86 Q70,88 70,92 Q70,96 73,98" fill="#5a3822" stroke="#6b4228" stroke-width="0.3"/>
+  <path d="M127,86 Q130,88 130,92 Q130,96 127,98" fill="#5a3822" stroke="#6b4228" stroke-width="0.3"/>
+
+  <!-- Ambient particles -->
+  <circle cx="25" cy="30" r="0.7" fill="#c4944a" opacity="0.12"/>
+  <circle cx="170" cy="45" r="0.9" fill="#d4c4a1" opacity="0.1"/>
+  <circle cx="30" cy="170" r="0.8" fill="#c4944a" opacity="0.1"/>
+
+  <!-- Name plate -->
+  <rect x="50" y="180" width="100" height="14" rx="2" fill="#1e1008" stroke="#8b3a1a" stroke-width="0.5" opacity="0.8"/>
+  <text x="100" y="191" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#c4944a" letter-spacing="2">MAGPIE</text>
+</svg>

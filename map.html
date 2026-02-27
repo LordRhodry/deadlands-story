@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Map — Blood on the Bayou</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav-bar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Blood on the Bayou</a>
+      <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">The Story</a></li>
+        <li><a href="characters.html">The Posse</a></li>
+        <li><a href="npcs.html">Faces &amp; Foes</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="map.html" class="active">Map</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div id="map-container">
+    <div id="map"></div>
+    <div class="map-legend">
+      <h4>Legend</h4>
+      <div class="legend-item"><span class="legend-dot" style="background:#c4944a;"></span> Arrival</div>
+      <div class="legend-item"><span class="legend-dot" style="background:#8b1a1a;"></span> Combat</div>
+      <div class="legend-item"><span class="legend-dot" style="background:#2a8b2a;"></span> Supernatural</div>
+      <div class="legend-item"><span class="legend-dot" style="background:#6b4a2a;"></span> Travel</div>
+      <div class="legend-item"><span class="legend-line"></span> Route</div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>Blood on the Bayou &bull; A Deadlands: The Weird West Campaign &bull; 1876–1877</p>
+    <p>Deadlands is &copy; Pinnacle Entertainment Group. This is a fan-made campaign chronicle.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/map.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Posse — Blood on the Bayou</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav-bar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Blood on the Bayou</a>
+      <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">The Story</a></li>
+        <li><a href="characters.html" class="active">The Posse</a></li>
+        <li><a href="npcs.html">Faces &amp; Foes</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="map.html">Map</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <h1>The Carthage Posse</h1>
+    <p class="subtitle">Six strangers summoned by a dead man's letters — now bound together by what they've seen</p>
+  </header>
+
+  <main class="main-content">
+
+    <section class="content-section">
+      <h2>The Protagonists</h2>
+      <p>They came from different walks of life, drawn to Perdition by letters that knew their secrets. What keeps them together now isn't loyalty or friendship — it's the shared knowledge that the things they've witnessed won't let them walk away.</p>
+    </section>
+
+    <div class="character-grid">
+
+      <div class="character-card" id="silas">
+        <div class="portrait-frame">
+          <img src="images/portraits/silas.svg" alt="Silas Calhoun portrait" class="portrait">
+        </div>
+        <h3>Silas "Six" Calhoun</h3>
+        <span class="role">Gunslinger &bull; Former Texas Ranger</span>
+        <div class="description">
+          <p>A lean, sun-weathered man in his early forties with a perpetual squint and a Colt Peacemaker that's seen more use than a man of the law ought to admit. Silas earned the nickname "Six" not for the chambers in his revolver, but for the six Rangers in his company who died in a Comanche raid he alone survived — a fact that haunts him more than any ghost.</p>
+          <p>Merriweather's letter told Silas that the raid wasn't what it seemed. That the Comanches were fleeing something, not attacking. That whatever they were running from followed the survivors.</p>
+          <p>Silas is the closest thing the posse has to a leader, though he'd deny the title. He's methodical, cautious, and deeply uncomfortable with the supernatural. He shoots what he can shoot and tries not to think too hard about the rest.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Hindrances</dt><dd>Haunted, Loyal, Stubborn</dd>
+            <dt>Edges</dt><dd>Quick Draw, Marksman, True Grit</dd>
+            <dt>Signature Gear</dt><dd>Matched pair of Colt Peacemakers, Ranger badge (kept hidden)</dd>
+          </dl>
+        </div>
+        <button class="btn-view-sheet">View Full Sheet</button>
+        <div class="player-notes">
+          <button class="notes-toggle">Player Notes</button>
+          <div class="notes-body">
+            <textarea placeholder="Write your notes about Silas here..."></textarea>
+            <span class="notes-saved">Saved</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="character-card" id="bella">
+        <div class="portrait-frame">
+          <img src="images/portraits/bella.svg" alt="Dr. Arabella Kingsley portrait" class="portrait">
+        </div>
+        <h3>Dr. Arabella "Bella" Kingsley</h3>
+        <span class="role">Mad Scientist &bull; Physician</span>
+        <div class="description">
+          <p>A sharp-tongued British expatriate who left London after her unconventional theories about ghost rock's biological applications got her laughed out of the Royal Society. Dr. Kingsley is brilliant, impatient, and dangerously curious — the kind of person who'd dissect a rattler while it was still biting her, just to see how the venom glands worked.</p>
+          <p>Her letter from Merriweather contained a formula — an incomplete equation for a ghost rock compound she'd been chasing for years. The final variables, the letter said, could only be found in Perdition.</p>
+          <p>Bella serves as the posse's medic and resident expert on "infernal devices." She's built a compact ghost rock-powered cauterizer she calls <strong>the Mercy</strong>, and she's not above field-testing new inventions on her companions, with or without their consent.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Hindrances</dt><dd>Curious, Arrogant, Outsider</dd>
+            <dt>Edges</dt><dd>McGyver, Healer, New Science</dd>
+            <dt>Signature Gear</dt><dd>"The Mercy" (ghost rock cauterizer), medical bag, journal of equations</dd>
+          </dl>
+        </div>
+        <button class="btn-view-sheet">View Full Sheet</button>
+        <div class="player-notes">
+          <button class="notes-toggle">Player Notes</button>
+          <div class="notes-body">
+            <textarea placeholder="Write your notes about Bella here..."></textarea>
+            <span class="notes-saved">Saved</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="character-card" id="josiah">
+        <div class="portrait-frame">
+          <img src="images/portraits/josiah.svg" alt="Reverend Josiah Blackwood portrait" class="portrait">
+        </div>
+        <h3>Reverend Josiah Blackwood</h3>
+        <span class="role">Blessed &bull; Itinerant Preacher</span>
+        <div class="description">
+          <p>A towering Black man with a voice that can fill a canyon and hands scarred from years of hard labor before he found the cloth. Josiah was a freedman who walked out of a Mississippi cotton field in 1865 and into a traveling ministry that took him across the frontier. He's seen enough evil — both human and otherwise — to know that prayer alone won't stop a bullet, which is why he carries a sawed-off shotgun he's named <strong>Ecclesiastes</strong>.</p>
+          <p>Merriweather's letter spoke of Josiah's younger sister, Miriam, who vanished from a freedmen's settlement in 1872. The letter claimed she was alive — and that Perdition held the truth of what happened to her.</p>
+          <p>Josiah is the moral compass of the group, though his faith has been tested hard since the events in the bayou. He's seen things that don't fit neatly into scripture, and the silence from above when he prays for answers is growing harder to bear.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Hindrances</dt><dd>Vow (protect the innocent), Wanted (minor — disputed property), Doubting</dd>
+            <dt>Edges</dt><dd>Blessed, Command, Brave</dd>
+            <dt>Signature Gear</dt><dd>"Ecclesiastes" (sawed-off shotgun), worn Bible, silver cross</dd>
+          </dl>
+        </div>
+        <button class="btn-view-sheet">View Full Sheet</button>
+        <div class="player-notes">
+          <button class="notes-toggle">Player Notes</button>
+          <div class="notes-body">
+            <textarea placeholder="Write your notes about Josiah here..."></textarea>
+            <span class="notes-saved">Saved</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="character-card" id="magpie">
+        <div class="portrait-frame">
+          <img src="images/portraits/magpie.svg" alt="Mei-Xing Magpie Chen portrait" class="portrait">
+        </div>
+        <h3>Mei-Xing "Magpie" Chen</h3>
+        <span class="role">Huckster &bull; Cardsharp</span>
+        <div class="description">
+          <p>A Chinese-American woman in her late twenties who learned to cheat at cards before she learned to cheat the spirits — though she'd argue the skills aren't so different. Magpie grew up in the maze-like alleys of Shan Fan, running errands for Kang's triad before she discovered she had a talent for <strong>hexslinging</strong>. She deals with the manitou the way she deals with poker opponents: by bluffing, misdirecting, and never showing her whole hand.</p>
+          <p>Merriweather's letter contained a single playing card — the Queen of Spades — and a note: <em>"She's been watching you play. Come to Perdition if you want to know who holds the rest of the deck."</em></p>
+          <p>Magpie is quick-witted, irreverent, and allergic to sincerity. She uses humor as armor. But since the bell tolled, she's had trouble sleeping. The manitou she bargains with have been... different. Hungrier.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Hindrances</dt><dd>Habit (gambling), Enemy (Kang Triad), Nightmares</dd>
+            <dt>Edges</dt><dd>Hexslinging, Luck, Quick</dd>
+            <dt>Signature Gear</dt><dd>Enchanted deck of cards, derringer (concealed), jade pendant</dd>
+          </dl>
+        </div>
+        <button class="btn-view-sheet">View Full Sheet</button>
+        <div class="player-notes">
+          <button class="notes-toggle">Player Notes</button>
+          <div class="notes-body">
+            <textarea placeholder="Write your notes about Magpie here..."></textarea>
+            <span class="notes-saved">Saved</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="character-card" id="coyote">
+        <div class="portrait-frame">
+          <img src="images/portraits/coyote.svg" alt="Coyote-Runs-Backward portrait" class="portrait">
+        </div>
+        <h3>Coyote-Runs-Backward</h3>
+        <span class="role">Shaman &bull; Comanche Outcast</span>
+        <div class="description">
+          <p>A wiry Comanche man of indeterminate age — he might be thirty or he might be sixty, and he'll give a different answer every time you ask. Coyote (as the posse calls him) was cast out from his band for reasons he refuses to discuss, though it clearly involved defying the tribal elders' wishes regarding something buried on their land.</p>
+          <p>He didn't receive a letter from Merriweather. He was already in Perdition when the others arrived, sitting on the porch of the general store as if he'd been waiting. "Took you long enough," was all he said.</p>
+          <p>Coyote communes with the nature spirits and has an uncanny knack for knowing when something is wrong with the land itself. He speaks in riddles when he feels like it and in blunt, cutting observations when he doesn't. He regards the rest of the posse with a mixture of amusement and exasperation, like a man watching children play with matches.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Hindrances</dt><dd>Outsider, Enigmatic, Old Ways Oath</dd>
+            <dt>Edges</dt><dd>Spirit Warrior, Danger Sense, Woodsman</dd>
+            <dt>Signature Gear</dt><dd>Medicine pouch, tomahawk, spirit fetishes</dd>
+          </dl>
+        </div>
+        <button class="btn-view-sheet">View Full Sheet</button>
+        <div class="player-notes">
+          <button class="notes-toggle">Player Notes</button>
+          <div class="notes-body">
+            <textarea placeholder="Write your notes about Coyote here..."></textarea>
+            <span class="notes-saved">Saved</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="character-card" id="lucky">
+        <div class="portrait-frame">
+          <img src="images/portraits/lucky.svg" alt="Lucinda Lucky Devereaux portrait" class="portrait">
+        </div>
+        <h3>Lucinda "Lucky" Devereaux</h3>
+        <span class="role">Saloon Owner &bull; Information Broker</span>
+        <div class="description">
+          <p>A Creole woman from New Orleans with an easy smile and eyes that miss nothing. Lucky ran one of the most profitable saloons on Bourbon Street before a business arrangement with a Bayou Vermilion agent went sour, leaving her establishment in ashes and a price on her head. She's no gunfighter and no practitioner of the arcane — what Lucky has is <strong>connections</strong>, an encyclopedic knowledge of who owes what to whom, and the ability to talk a rattlesnake out of its skin.</p>
+          <p>Merriweather's letter told her that the Bayou Vermilion agent who burned her saloon was a member of the Consortium — and that the ghost rock shipments passing through Perdition could be her leverage to rebuild everything she'd lost.</p>
+          <p>Lucky is the posse's negotiator, quartermaster, and resident voice of pragmatism. She doesn't believe in heroes, but she does believe in debts — and right now, the Consortium owes her a great deal.</p>
+        </div>
+        <div class="stats">
+          <dl>
+            <dt>Hindrances</dt><dd>Vengeful, Wanted (Bayou Vermilion), Greedy (minor)</dd>
+            <dt>Edges</dt><dd>Charismatic, Connections, Strong Willed</dd>
+            <dt>Signature Gear</dt><dd>Pocket pistol, account ledger, extensive wardrobe</dd>
+          </dl>
+        </div>
+        <button class="btn-view-sheet">View Full Sheet</button>
+        <div class="player-notes">
+          <button class="notes-toggle">Player Notes</button>
+          <div class="notes-body">
+            <textarea placeholder="Write your notes about Lucky here..."></textarea>
+            <span class="notes-saved">Saved</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Blood on the Bayou &bull; A Deadlands: The Weird West Campaign &bull; 1876–1877</p>
+    <p>Deadlands is &copy; Pinnacle Entertainment Group. This is a fan-made campaign chronicle.</p>
+  </footer>
+
+  <script src="js/notes.js"></script>
+  <script src="js/charsheet.js"></script>
+
+</body>
+</html>

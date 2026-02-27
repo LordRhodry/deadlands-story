@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="josiah-bg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#3d2215"/>
+      <stop offset="100%" stop-color="#1a0e08"/>
+    </radialGradient>
+    <radialGradient id="josiah-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c4944a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#c4944a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" fill="url(#josiah-bg)"/>
+  <rect width="200" height="200" fill="url(#josiah-glow)"/>
+
+  <!-- Border frame -->
+  <rect x="4" y="4" width="192" height="192" fill="none" stroke="#8b3a1a" stroke-width="1.5" opacity="0.6"/>
+  <rect x="8" y="8" width="184" height="184" fill="none" stroke="#c4944a" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Broad shoulders -->
+  <path d="M35,200 Q42,168 58,155 Q72,145 88,140 L100,138 L112,140 Q128,145 142,155 Q158,168 165,200" fill="#1a0e08" stroke="#3d2215" stroke-width="0.5"/>
+
+  <!-- Coat/jacket -->
+  <path d="M58,158 Q70,148 88,142 L100,140 L112,142 Q130,148 142,158 L140,175 Q100,165 60,175 Z" fill="#2a1508" stroke="#3d2215" stroke-width="0.5"/>
+
+  <!-- White clergy collar -->
+  <rect x="88" y="132" width="24" height="8" rx="2" fill="#d4c4a1" opacity="0.8"/>
+  <rect x="90" y="133" width="20" height="6" rx="1.5" fill="none" stroke="#c4944a" stroke-width="0.3" opacity="0.5"/>
+  <!-- Collar tab -->
+  <rect x="97" y="131" width="6" height="10" rx="1" fill="#e8dcc8" opacity="0.7"/>
+
+  <!-- Neck - strong -->
+  <path d="M88,132 Q88,125 90,118 L110,118 Q112,125 112,132" fill="#4a2a15" stroke="#5a3418" stroke-width="0.3"/>
+
+  <!-- Head shape - strong, dignified -->
+  <ellipse cx="100" cy="88" rx="30" ry="36" fill="#4a2a15" stroke="#5a3418" stroke-width="0.5"/>
+
+  <!-- Jaw - strong, broad -->
+  <path d="M72,95 Q76,118 90,126 Q100,130 110,126 Q124,118 128,95" fill="#4a2a15"/>
+
+  <!-- Eyes - steady, calm -->
+  <ellipse cx="87" cy="86" rx="6" ry="3.5" fill="#2a1508" stroke="#5a3418" stroke-width="0.5"/>
+  <ellipse cx="113" cy="86" rx="6" ry="3.5" fill="#2a1508" stroke="#5a3418" stroke-width="0.5"/>
+  <circle cx="88" cy="85.5" r="2.2" fill="#3d2215"/>
+  <circle cx="114" cy="85.5" r="2.2" fill="#3d2215"/>
+  <!-- Eye light - warm, knowing -->
+  <circle cx="88.5" cy="85" r="1" fill="#c4944a" opacity="0.6"/>
+  <circle cx="114.5" cy="85" r="1" fill="#c4944a" opacity="0.6"/>
+
+  <!-- Eyebrows - strong, level -->
+  <path d="M79,80 Q84,78 94,80" fill="none" stroke="#3d1e0e" stroke-width="1.5" opacity="0.7"/>
+  <path d="M106,80 Q116,78 121,80" fill="none" stroke="#3d1e0e" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Nose - broad, strong -->
+  <path d="M97,88 L95,100 Q98,104 100,104 Q102,104 105,100 L103,88" fill="none" stroke="#5a3418" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Mouth - composed, slight warmth -->
+  <path d="M90,110 Q95,113 100,112 Q105,113 110,110" fill="none" stroke="#6b4020" stroke-width="1" opacity="0.6"/>
+
+  <!-- Hair - close cropped -->
+  <path d="M72,82 Q70,62 78,52 Q88,42 100,40 Q112,42 122,52 Q130,62 128,82" fill="#2a1508" stroke="#3d1e0e" stroke-width="0.5"/>
+
+  <!-- Hair texture suggestion -->
+  <path d="M78,55 Q82,52 86,54" fill="none" stroke="#3d2215" stroke-width="0.5" opacity="0.4"/>
+  <path d="M90,48 Q96,45 102,47" fill="none" stroke="#3d2215" stroke-width="0.5" opacity="0.4"/>
+  <path d="M106,49 Q112,46 118,50" fill="none" stroke="#3d2215" stroke-width="0.5" opacity="0.4"/>
+  <path d="M114,55 Q118,52 122,54" fill="none" stroke="#3d2215" stroke-width="0.5" opacity="0.4"/>
+
+  <!-- Ears -->
+  <ellipse cx="70" cy="90" rx="4" ry="8" fill="#4a2a15" stroke="#5a3418" stroke-width="0.3"/>
+  <ellipse cx="130" cy="90" rx="4" ry="8" fill="#4a2a15" stroke="#5a3418" stroke-width="0.3"/>
+
+  <!-- Subtle cross shadow behind (spiritual element) -->
+  <line x1="100" y1="20" x2="100" y2="32" stroke="#c4944a" stroke-width="0.8" opacity="0.12"/>
+  <line x1="94" y1="24" x2="106" y2="24" stroke="#c4944a" stroke-width="0.8" opacity="0.12"/>
+
+  <!-- Ambient particles -->
+  <circle cx="28" cy="40" r="0.8" fill="#c4944a" opacity="0.12"/>
+  <circle cx="170" cy="55" r="1" fill="#d4c4a1" opacity="0.1"/>
+  <circle cx="35" cy="160" r="0.7" fill="#c4944a" opacity="0.1"/>
+  <circle cx="168" cy="170" r="0.9" fill="#c4944a" opacity="0.08"/>
+
+  <!-- Name plate -->
+  <rect x="50" y="180" width="100" height="14" rx="2" fill="#1a0e08" stroke="#8b3a1a" stroke-width="0.5" opacity="0.8"/>
+  <text x="100" y="191" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#c4944a" letter-spacing="2">JOSIAH</text>
+</svg>

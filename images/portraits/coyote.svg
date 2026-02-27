@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="coyote-bg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#3d2e1a"/>
+      <stop offset="100%" stop-color="#1e1408"/>
+    </radialGradient>
+    <radialGradient id="coyote-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4c4a1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#d4c4a1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" fill="url(#coyote-bg)"/>
+  <rect width="200" height="200" fill="url(#coyote-glow)"/>
+
+  <!-- Border frame -->
+  <rect x="4" y="4" width="192" height="192" fill="none" stroke="#8b3a1a" stroke-width="1.5" opacity="0.6"/>
+  <rect x="8" y="8" width="184" height="184" fill="none" stroke="#c4944a" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Shoulders -->
+  <path d="M42,200 Q50,170 65,158 Q80,148 100,144 Q120,148 135,158 Q150,170 158,200" fill="#3d2518" stroke="#5a3418" stroke-width="0.5"/>
+
+  <!-- Leather/hide garment -->
+  <path d="M72,162 Q80,150 92,145 L100,142 L108,145 Q120,150 128,162" fill="#4a3018" stroke="#6b4220" stroke-width="0.5"/>
+  <!-- Fringe detail on garment -->
+  <line x1="76" y1="162" x2="74" y2="172" stroke="#6b4220" stroke-width="0.5" opacity="0.5"/>
+  <line x1="80" y1="160" x2="78" y2="170" stroke="#6b4220" stroke-width="0.5" opacity="0.5"/>
+  <line x1="84" y1="158" x2="82" y2="168" stroke="#6b4220" stroke-width="0.5" opacity="0.5"/>
+  <line x1="116" y1="158" x2="118" y2="168" stroke="#6b4220" stroke-width="0.5" opacity="0.5"/>
+  <line x1="120" y1="160" x2="122" y2="170" stroke="#6b4220" stroke-width="0.5" opacity="0.5"/>
+  <line x1="124" y1="162" x2="126" y2="172" stroke="#6b4220" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- Bone/bead necklace -->
+  <path d="M82,148 Q90,152 100,153 Q110,152 118,148" fill="none" stroke="#d4c4a1" stroke-width="1" opacity="0.5"/>
+  <circle cx="88" cy="151" r="1.5" fill="#d4c4a1" opacity="0.4"/>
+  <circle cx="94" cy="153" r="1.2" fill="#d4c4a1" opacity="0.4"/>
+  <circle cx="100" cy="154" r="1.5" fill="#c4944a" opacity="0.5"/>
+  <circle cx="106" cy="153" r="1.2" fill="#d4c4a1" opacity="0.4"/>
+  <circle cx="112" cy="151" r="1.5" fill="#d4c4a1" opacity="0.4"/>
+
+  <!-- Neck -->
+  <path d="M90,140 Q90,132 92,124 L108,124 Q110,132 110,140" fill="#5a3822" stroke="#6b4228" stroke-width="0.3"/>
+
+  <!-- Head shape - strong, angular, weathered -->
+  <ellipse cx="100" cy="92" rx="28" ry="36" fill="#5a3822" stroke="#6b4228" stroke-width="0.5"/>
+
+  <!-- Jaw -->
+  <path d="M74,98 Q78,118 90,126 Q100,131 110,126 Q122,118 126,98" fill="#5a3822"/>
+
+  <!-- Weathered face lines -->
+  <path d="M78,100 Q80,108 82,115" fill="none" stroke="#4a2a15" stroke-width="0.6" opacity="0.5"/>
+  <path d="M122,100 Q120,108 118,115" fill="none" stroke="#4a2a15" stroke-width="0.6" opacity="0.5"/>
+  <path d="M85,95 Q83,98 82,102" fill="none" stroke="#4a2a15" stroke-width="0.4" opacity="0.4"/>
+  <path d="M115,95 Q117,98 118,102" fill="none" stroke="#4a2a15" stroke-width="0.4" opacity="0.4"/>
+
+  <!-- Eyes - deep-set, knowing -->
+  <path d="M82,87 Q87,84 93,87 Q90,90 84,89 Z" fill="#2a1508" stroke="#5a3418" stroke-width="0.5"/>
+  <path d="M118,87 Q113,84 107,87 Q110,90 116,89 Z" fill="#2a1508" stroke="#5a3418" stroke-width="0.5"/>
+  <!-- Iris - warm amber -->
+  <circle cx="87" cy="87.5" r="1.8" fill="#4a2a15"/>
+  <circle cx="113" cy="87.5" r="1.8" fill="#4a2a15"/>
+  <!-- Eye light -->
+  <circle cx="87.5" cy="87" r="0.9" fill="#c4944a" opacity="0.7"/>
+  <circle cx="113.5" cy="87" r="0.9" fill="#c4944a" opacity="0.7"/>
+
+  <!-- Brow ridge - heavy, pronounced -->
+  <path d="M78,82 Q85,79 94,82" fill="none" stroke="#4a2a15" stroke-width="1.2" opacity="0.6"/>
+  <path d="M106,82 Q115,79 122,82" fill="none" stroke="#4a2a15" stroke-width="1.2" opacity="0.6"/>
+
+  <!-- Nose - strong, aquiline -->
+  <path d="M98,88 L95,102 Q98,106 100,106 Q102,106 105,102 L102,88" fill="none" stroke="#6b4228" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Mouth - stoic -->
+  <path d="M90,114 Q96,116 100,115 Q104,116 110,114" fill="none" stroke="#6b4228" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Long hair - flowing down both sides -->
+  <path d="M74,85 Q70,60 80,48 Q90,38 100,36 Q110,38 120,48 Q130,60 126,85" fill="#1e1008" stroke="#2a1508" stroke-width="0.5"/>
+
+  <!-- Hair flowing down left -->
+  <path d="M72,85 Q66,110 62,140 Q60,160 58,180" fill="none" stroke="#1e1008" stroke-width="8"/>
+  <path d="M72,85 Q66,110 62,140 Q60,160 58,180" fill="none" stroke="#2a1508" stroke-width="4"/>
+
+  <!-- Hair flowing down right -->
+  <path d="M128,85 Q134,110 138,140 Q140,160 142,180" fill="none" stroke="#1e1008" stroke-width="8"/>
+  <path d="M128,85 Q134,110 138,140 Q140,160 142,180" fill="none" stroke="#2a1508" stroke-width="4"/>
+
+  <!-- Hair strand details -->
+  <path d="M66,100 Q64,120 62,140" fill="none" stroke="#2a1508" stroke-width="0.5" opacity="0.4"/>
+  <path d="M134,100 Q136,120 138,140" fill="none" stroke="#2a1508" stroke-width="0.5" opacity="0.4"/>
+
+  <!-- Center part -->
+  <line x1="100" y1="36" x2="100" y2="55" stroke="#2a1508" stroke-width="0.6" opacity="0.4"/>
+
+  <!-- Feather in hair (left side) -->
+  <path d="M64,70 L58,42 L56,40" fill="none" stroke="#d4c4a1" stroke-width="1.2" opacity="0.7"/>
+  <path d="M58,42 Q55,48 56,55 Q58,48 60,52 Q58,55 57,62 Q60,56 62,60 Q60,63 60,68" fill="none" stroke="#d4c4a1" stroke-width="0.6" opacity="0.5"/>
+  <!-- Feather spine -->
+  <line x1="58" y1="42" x2="62" y2="68" stroke="#c4944a" stroke-width="0.4" opacity="0.6"/>
+  <!-- Feather binding -->
+  <circle cx="63" cy="72" r="1.5" fill="#8b3a1a" opacity="0.6"/>
+  <line x1="62" y1="70" x2="64" y2="74" stroke="#c4944a" stroke-width="0.5" opacity="0.5"/>
+
+  <!-- Second smaller feather -->
+  <path d="M68,75 L66,55 L65,52" fill="none" stroke="#c4944a" stroke-width="0.8" opacity="0.4"/>
+  <path d="M66,55 Q64,58 65,62 Q66,59 68,62 Q67,65 67,70" fill="none" stroke="#c4944a" stroke-width="0.4" opacity="0.3"/>
+
+  <!-- Leather hair wrap -->
+  <rect x="61" y="74" width="6" height="3" rx="0.5" fill="#6b4220" opacity="0.5"/>
+
+  <!-- Ears (partially hidden by hair) -->
+  <path d="M73,88 Q70,90 70,94 Q70,98 73,100" fill="#5a3822" stroke="#6b4228" stroke-width="0.3"/>
+
+  <!-- Ambient particles - like firefly spirits -->
+  <circle cx="22" cy="32" r="1" fill="#c4944a" opacity="0.15"/>
+  <circle cx="175" cy="45" r="0.8" fill="#d4c4a1" opacity="0.12"/>
+  <circle cx="30" cy="150" r="1.2" fill="#c4944a" opacity="0.08"/>
+  <circle cx="172" cy="165" r="0.7" fill="#c4944a" opacity="0.12"/>
+  <circle cx="48" cy="85" r="0.5" fill="#d4c4a1" opacity="0.1"/>
+
+  <!-- Name plate -->
+  <rect x="50" y="180" width="100" height="14" rx="2" fill="#1e1408" stroke="#8b3a1a" stroke-width="0.5" opacity="0.8"/>
+  <text x="100" y="191" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#c4944a" letter-spacing="2">COYOTE</text>
+</svg>
